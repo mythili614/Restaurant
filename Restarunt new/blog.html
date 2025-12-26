@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Blog | Bookmytable</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f6efe3;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+  background:#bfa46f;
+  padding:18px 50px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.navbar a{
+  color:#fff;
+  text-decoration:none;
+  font-size:18px;
+}
+
+/* ===== HEADER ===== */
+.header{
+  background:#e3d8c8;
+  padding:30px 50px;
+  display:flex;
+  align-items:center;
+  gap:40px;
+}
+
+.logo h1{
+  font-size:34px;
+  color:#bfa46f;
+}
+
+.logo p{
+  color:#fff;
+  font-size:14px;
+}
+
+.search{
+  flex:1;
+  position:relative;
+}
+
+.search input{
+  width:100%;
+  padding:16px 55px 16px 25px;
+  border-radius:30px;
+  border:none;
+  font-size:16px;
+}
+
+.search i{
+  position:absolute;
+  right:22px;
+  top:50%;
+  transform:translateY(-50%);
+  font-size:18px;
+}
+
+.icons{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  color:#bfa46f;
+  font-size:20px;
+}
+
+.profile img{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+}
+
+/* ===== BLOG TITLE ===== */
+.blog-head{
+  text-align:center;
+  padding:40px 0 20px;
+}
+
+.blog-head h2{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+.blog-head p{
+  font-size:18px;
+}
+
+/* ===== BLOG IMAGE ===== */
+.blog-img img{
+  width:100%;
+  height:520px;
+  object-fit:cover;
+}
+
+
+.blog-text{
+  background:#f6efe3;
+  padding:40px 60px;
+}
+
+
+
+
+/* ===== FOOTER ===== */
+.footer{
+  background:#bfa46f;
+  padding:50px 60px 30px;
+  color:#fff;
+}
+
+.footer-top{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+}
+
+.footer h3{
+  margin-bottom:18px;
+  font-size:20px;
+}
+
+.footer p{
+  margin-bottom:12px;
+  font-size:16px;
+}
+
+/* ===== DIVIDER ===== */
+.footer-line{
+  margin:40px 0 30px;
+  border-top:2px solid rgba(255,255,255,0.6);
+}
+
+/* ===== CITY LINKS ===== */
+.footer-cities{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  font-size:16px;
+}
+
+/* ===== BOTTOM BAR ===== */
+.footer-bottom{
+  background:#2e2e2e;
+  padding:25px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:#fff;
+  font-size:16px;
+}
+
+.footer-contact p{
+  margin:6px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <a href="home.html">Home</a>
+  <a href="reservation.html">Reservation</a>
+  <a href="blog.html">Blog</a>
+  <a href="about us.html">About us</a>
+  <a href="contact.html">Contact us</a>
+  <a href="help.html">Help</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">
+    <h1>Bookmytable</h1>
+    <p>Never wait for your meal</p>
+  </div>
+
+  <div class="search">
+    <input type="text" placeholder="Search">
+    <i class="fa fa-search"></i>
+  </div>
+
+  <div class="icons">
+    <i class="fa-regular fa-bell"></i>
+    <i class="fa-solid fa-headset"></i>
+    <i class="fa-regular fa-heart"></i>
+    <div class="profile">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg">
+    </div>
+  </div>
+</div>
+
+<!-- BLOG HEADING -->
+<div class="blog-head">
+  <h2>From Our Blog</h2>
+  <p>Stay Inspired with Dining Trends Tips & News</p>
+</div>
+
+<!-- BLOG IMAGE -->
+<div class="blog-img">
+  <img src="ChatGPT Image Jul 15, 2025, 12_35_28 PM 1.png">
+</div>
+
+<div class="blog-text">
+   <p>
+            Discover the most loved spots to impress your partner and reserve your perfect table in seconds.
+            Enjoy eating out without compromising your health goals. Beat the crowd and avoid disappointment—here’s why early reservations matter more than ever.
+        </p>
+
+        <p>
+            We’ve handpicked restaurants that offer great food and fun vibes for all ages.
+            Explore venues known for the best ambiance, special menus, and unforgettable dining experiences.
+        </p>
+    </div>
+
+</div>
+
+
+<footer>
+
+  <!-- TOP FOOTER -->
+  <div class="footer">
+
+    <div class="footer-top">
+      <div>
+        <h3>Company</h3>
+        <p>About Us</p>
+        <p>Contact Us</p>
+        <p>Customer Reviews</p>
+        <p>Add Your Restaurant</p>
+      </div>
+
+      <div>
+        <h3>Policy Info</h3>
+        <p>Terms & Conditions</p>
+        <p>Cookies Policy</p>
+        <p>Cancellation Policy</p>
+        <p>Privacy Policy</p>
+      </div>
+
+      <div>
+        <h3>Cities</h3>
+        <p>Chennai</p>
+        <p>Bangalore</p>
+        <p>Hyderabad</p>
+        <p>Mumbai</p>
+      </div>
+
+      <div>
+        <h3>Help</h3>
+        <p>Booking Status</p>
+        <p>Add Restaurant</p>
+      </div>
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="footer-line"></div>
+
+    <!-- CITY LINKS -->
+    <div class="footer-cities">
+      <p>Restaurant in Chennai</p>
+      <p>Restaurant in Bangalore</p>
+      <p>Restaurant in Hyderabad</p>
+
+      <p>Restaurant in Pune</p>
+      <p>Restaurant in Kolkata</p>
+      <p>Restaurant in Mumbai</p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM FOOTER -->
+  <div class="footer-bottom">
+    <div>
+      © 2025 Book My Table.Co.in. All rights reserved.
+    </div>
+
+    <div class="footer-contact">
+      <p>📞 (123) 8940-985498</p>
+      <p>✉ Info@Bookmytable.com</p>
+      <p>📍 Chennai 54375387</p>
+    </div>
+  </div>
+
+</footer>
+<!-- FOOTER END -->
+
+</body>
+</html>

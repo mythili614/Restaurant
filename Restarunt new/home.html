@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  /* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:'Poppins', sans-serif;
+  background:#F5EBDD;
+}
+img{ display:block; }
+
+/* ================= NAVBAR ================= */
+/* ===== NAV BAR ===== */
+.nav{
+  background:#B89C65;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+}
+
+.nav a{
+  text-decoration:none;
+  font-size:16px;
+  font-weight:500;
+  color:#F5EBDD;
+}
+
+/* HEADER */
+.header{
+  background:#D8C9B0;
+  padding:20px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo h1{
+  font-size:32px;
+}
+.logo span{ color:#B89C65; }
+
+.search{
+  flex:1;
+  margin:0 40px;
+  background:#fff;
+  border-radius:40px;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.search input{
+  border:none;
+  outline:none;
+  width:100%;
+  font-size:16px;
+}
+
+.icons{
+  display:flex;
+  gap:22px;
+  font-size:20px;
+}
+.icons a{
+  color:#B89C65;
+}
+
+
+
+.hero{
+  height:420px;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.35)
+    ),
+    url("frame 419.png");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  padding-left:80px;
+}
+
+/* HERO TEXT */
+.hero h1{
+  color:#fff;
+  font-size:34px;
+  font-weight:500;
+  line-height:1.4;
+  max-width:700px;
+  letter-spacing:4px;
+}
+
+/* ===== SECTION ===== */
+.explore-section{
+  background:#F5EBDD;
+  padding:60px 0;
+  overflow:hidden;
+}
+
+.explore-title{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  margin-bottom:50px;
+  color:#222;
+}
+
+/* ===== SLIDER ===== */
+.slider{
+  width:100%;
+  overflow:hidden;
+}
+
+.slider-track{
+  display:flex;
+  gap:40px;
+  width:max-content;
+
+  /* 🔥 KEY PART */
+  animation: slideReverse 18s ease-in-out infinite alternate;
+}
+
+/* CARD */
+.card{
+  min-width:360px;
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:25px;
+}
+
+.card h3{
+  text-align:center;
+  margin-top:18px;
+  font-size:22px;
+  font-weight:500;
+  color:#222;
+}
+
+/* ===== HOW IT WORKS SECTION ===== */
+.how-section{
+  background:#F5EBDD;
+  padding:80px 60px;
+}
+
+.how-title{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  margin-bottom:70px;
+  color:#222;
+}
+
+/* STEPS */
+.how-steps{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  text-align:center;
+  gap:40px;
+}
+
+.step{
+  flex:1;
+}
+
+.step i{
+  font-size:64px;
+  color:#B89C65;
+  margin-bottom:30px;
+}
+
+.step p{
+  font-size:20px;
+  font-weight:500;
+  color:#000;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes slideReverse{
+  0%{
+    transform:translateX(0);      /* visible on load */
+  }
+  100%{
+    transform:translateX(-55%);   /* move left */
+  }
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:992px){
+  .header{
+    flex-direction:column;
+  }
+}
+
+@media(max-width:600px){
+  .navbar ul{
+    flex-wrap:wrap;
+    gap:15px;
+    justify-content:center;
+  }
+
+  .modal{
+    width:90%;
+  }
+}
+
+
+/* ===== CUSTOMER REVIEWS SECTION ===== */
+.reviews-section{
+  height:380px;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.35),
+      rgba(0,0,0,0.35)
+    ),
+    url("frame 429.png");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* TITLE */
+.reviews-title{
+  color:#fff;
+  font-size:36px;
+  font-weight:600;
+  letter-spacing:6px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+  .reviews-title{
+    font-size:26px;
+    letter-spacing:3px;
+    text-align:center;
+  }
+
+  .reviews-section{
+    height:260px;
+  }
+}
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+}
+
+/* ===== TESTIMONIAL SECTION ===== */
+.testimonial-section{
+  background:#B89C65;
+  padding:70px 80px;
+}
+
+/* ROW */
+.testimonial-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:center;
+  gap:40px;
+}
+
+/* CARD */
+.testimonial{
+  flex:1;
+  color:#fff;
+}
+
+/* PROFILE IMAGE */
+.testimonial img{
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:18px;
+}
+
+/* NAME */
+.testimonial h3{
+  font-size:18px;
+  font-weight:500;
+  margin-bottom:8px;
+}
+
+/* STARS */
+.stars{
+  color:#E6FF6A;
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+/* REVIEW TEXT */
+.testimonial p{
+  font-size:15px;
+  font-weight:400;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .testimonial-row{
+    flex-direction:column;
+  }
+
+  .testimonial-section{
+    padding:60px 30px;
+  }
+}
+
+
+
+
+/* ===== GET OFFERS SECTION ===== */
+.offers-section{
+  background:#F5EBDD;
+  padding:70px 80px;
+}
+
+/* CONTAINER */
+.offers-container{
+  display:flex;
+  gap:60px;
+  align-items:center;
+}
+
+/* LEFT MAP */
+.map-box{
+  flex:1;
+  background:#eaeaea;
+  height:260px;
+  border-radius:12px;
+  position:relative;
+  overflow:hidden;
+}
+
+.map-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* CONTACT INFO */
+.contact-info{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  color:#222;
+  font-size:14px;
+}
+
+.contact-info p{
+  margin-bottom:6px;
+}
+
+/* RIGHT CONTENT */
+.subscribe-box{
+  flex:1;
+}
+
+.subscribe-box h2{
+  font-size:30px;
+  font-weight:600;
+  margin-bottom:35px;
+}
+
+/* INPUT ROW */
+.subscribe-row{
+  display:flex;
+  gap:20px;
+}
+
+.subscribe-row input{
+  flex:1;
+  padding:14px 18px;
+  border:none;
+  border-radius:14px;
+  font-size:16px;
+  outline:none;
+}
+
+.subscribe-row button{
+  background:#B89C65;
+  color:#fff;
+  border:none;
+  padding:14px 34px;
+  border-radius:14px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+  .offers-container{
+    flex-direction:column;
+  }
+
+  .offers-section{
+    padding:60px 30px;
+  }
+
+  .subscribe-row{
+    flex-direction:column;
+  }
+}
+
+/* ================= FOOTER ================= */
+.footer{
+  background:#B89C65;
+  color:#fff;
+  padding:80px 90px 60px;
+  margin:0;                 /* 🔥 NO GAP */
+}
+
+/* TOP */
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  gap:60px;
+}
+
+.footer-col h4{
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:25px;
+}
+
+.footer-col p{
+  font-size:16px;
+  margin-bottom:14px;
+  cursor:pointer;
+}
+
+/* LINE */
+.footer-line{
+  height:1px;
+  background:#ffffff;
+  margin:50px 0;
+}
+
+/* BOTTOM */
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:25px;
+}
+
+.footer-bottom p{
+  font-size:16px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .footer-top{
+    flex-direction:column;
+  }
+
+  .footer-bottom{
+    flex-direction:column;
+  }
+}
+
+/* ================= COPYRIGHT BAR ================= */
+.copyright-bar{
+  background:#2f2f2f;
+  color:#fff;
+  padding:30px 80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  margin:0;              /* 🔥 NO GAP */
+}
+
+/* CENTER TEXT */
+.copyright-text{
+  font-size:16px;
+  font-weight:500;
+  text-align:center;
+  flex:1;
+}
+
+/* SOCIAL ICONS */
+.social-icons{
+  display:flex;
+  gap:20px;
+  font-size:20px;
+}
+
+.social-icons .fa-facebook-f{ color:#1877f2; }
+.social-icons .fa-twitter{ color:#1da1f2; }
+.social-icons .fa-instagram{ color:#e1306c; }
+
+/* CONTACT DETAILS */
+.contact-details{
+  font-size:16px;
+  line-height:1.6;
+}
+
+.contact-details i{
+  margin-right:8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .copyright-bar{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .contact-details{
+    text-align:center;
+  }
+}
+/* RESPONSIVE */
+@media(max-width:900px){
+  .header{
+    flex-direction:column;
+    gap:20px;
+  }
+  .search{
+    width:100%;
+    margin:0;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="nav">
+ <a href="home.html">Home</a>
+  <a href="reservation.html">Reservation</a>
+  <a href="blog.html">Blog</a>
+  <a href="about us.html">About us</a>
+  <a href="contact.html">Contact us</a>
+  <a href="help.html">Help</a>
+</div>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="logo">
+    <h1><span>Book</span>mytable</h1>
+    <p>Never wait for your meal</p>
+  </div>
+
+  <div class="search">
+    <input placeholder="Search">
+    <i class="fa fa-search"></i>
+  </div>
+
+  <!-- ICONS -->
+  <div class="icons">
+    <a href="contact.html"><i class="fa fa-headset"></i></a>
+    <a href="wishlist.html"><i class="fa fa-heart"></i></a>
+  </div>
+</div>
+
+<!-- HERO IMAGE -->
+
+<section class="hero">
+  <h1>
+    Book Table at your favourite restaurant and<br>
+    get served instantly
+  </h1>
+</section>
+
+
+
+<section class="explore-section">
+
+  <div class="explore-title">
+    Explore restaurant your city
+  </div>
+
+  <div class="slider">
+    <div class="slider-track">
+
+      <div class="card">
+        <img src="unsplash_0sFJETeW64k.png">
+        <h3>Bangalore</h3>
+      </div>
+
+      <div class="card">
+        <img src="unsplash_AGdxYn7e-5Q.png">
+        <h3>Mumbai</h3>
+      </div>
+
+      <div class="card">
+        <img src="unsplash_tsB97NwNX28.png">
+        <h3>Chennai</h3>
+      </div>
+
+      <div class="card">
+        <img src="unsplash_0sFJETeW64k.png">
+        <h3>Delhi</h3>
+      </div>
+
+      <div class="card">
+        <img src="unsplash_AGdxYn7e-5Q.png">
+        <h3>Hyderabad</h3>
+      </div>
+
+      <div class="card">
+        <img src="unsplash_tsB97NwNX28.png">
+        <h3>Kolkata</h3>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="how-section">
+
+  <div class="how-title">
+    How it works
+  </div>
+
+  <div class="how-steps">
+
+    <div class="step">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <p>Search restaurant</p>
+    </div>
+
+    <div class="step">
+      <i class="fa-regular fa-calendar"></i>
+      <p>Select date/time</p>
+    </div>
+
+    <div class="step">
+      <i class="fa-solid fa-chair"></i>
+      <p>Reserve your table</p>
+    </div>
+
+    <div class="step">
+      <i class="fa-solid fa-utensils"></i>
+      <p>Get served instantly</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ===== CUSTOMER REVIEWS ===== -->
+<section class="reviews-section">
+  <div class="reviews-title">
+    Customer Reviews
+  </div>
+</section>
+
+
+<!-- ===== TESTIMONIALS (NO GAP CONTINUE) ===== -->
+<section class="testimonial-section">
+
+  <div class="testimonial-row">
+
+    <!-- CARD 1 -->
+    <div class="testimonial">
+      <img src="Photo by Patrick T'Kindt.png">
+      <h3>Aman p.</h3>
+      <div class="stars">★★★★★</div>
+      <p>Great and excellent service</p>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="testimonial">
+      <img src="Photo by Lesly Juarez.png">
+      <h3>David.p</h3>
+      <div class="stars">★★★★★</div>
+      <p>Great and excellent service</p>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="testimonial">
+      <img src="Photo by H Liu.png">
+      <h3>Gopi.p</h3>
+      <div class="stars">★★★★★</div>
+      <p>Flexible Service</p>
+    </div>
+
+  </div>
+
+</section>
+<!-- ===== GET OFFERS SECTION ===== -->
+<section class="offers-section">
+
+  <div class="offers-container">
+
+    <!-- LEFT MAP -->
+    <div class="map-box">
+      <img src="ChatGPT Image Jul 2, 2025, 06_41_54 PM 1.png">
+      <div class="contact-info">
+        <p>📞 (123) 8940-985498</p>
+        <p>✉️ Info@Bookmytable.com</p>
+        <p>📍 Chennai 54375387</p>
+      </div>
+    </div>
+
+    <!-- RIGHT SUBSCRIBE -->
+    <div class="subscribe-box">
+      <h2>Get offers in Your Inbox</h2>
+
+      <div class="subscribe-row">
+        <input type="email" placeholder="Enter your mail">
+        <button>Subscribe</button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+  <!-- TOP LINKS -->
+  <div class="footer-top">
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About Us</p>
+      <p>Contact Us</p>
+      <p>Customer Reviews</p>
+      <p>Add Your Restaurant</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Policy Info</h4>
+      <p>Terms & Conditions</p>
+      <p>Cookies Policy</p>
+      <p>Cancellation Policy</p>
+      <p>Privacy Policy</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Cities</h4>
+      <p>Chennai</p>
+      <p>Bangalore</p>
+      <p>Hyderabad</p>
+      <p>Mumbai</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <p>Booking Status</p>
+      <p>Add Restaurant</p>
+    </div>
+
+  </div>
+
+  <!-- DIVIDER -->
+  <div class="footer-line"></div>
+
+  <!-- BOTTOM LINKS -->
+  <div class="footer-bottom">
+    <p>Restaurant in Chennai</p>
+    <p>Restaurant in Bangalore</p>
+    <p>Restaurant in Hyderabad</p>
+    <p>Restaurant in Pune</p>
+    <p>Restaurant in Kolkata</p>
+    <p>Restaurant in Mumbai</p>
+  </div>
+
+</footer>
+
+<!-- ================= COPYRIGHT BAR ================= -->
+<div class="copyright-bar">
+
+  <!-- CENTER TEXT -->
+  <div class="copyright-text">
+    © 2025 Book My Table.Co.in. All rights reserved.
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-instagram"></i>
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div class="contact-details">
+    <p><i class="fa fa-phone"></i> (123) 8940-985498</p>
+    <p><i class="fa fa-envelope"></i> Info@Bookmytable.com</p>
+    <p><i class="fa fa-location-dot"></i> Chennai 54375387</p>
+  </div>
+
+</div>
+
+
+
+
+
+</body>
+</html>

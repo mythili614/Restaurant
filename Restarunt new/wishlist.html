@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wishlist</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    /* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:'Poppins', sans-serif;
+  background:#F5EBDD;
+}
+img{ display:block; }
+
+/* ================= NAVBAR ================= */
+/* ===== NAV BAR ===== */
+.nav{
+  background:#B89C65;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+}
+
+.nav a{
+  text-decoration:none;
+  font-size:16px;
+  font-weight:500;
+  color:#F5EBDD;
+}
+
+/* HEADER */
+.header{
+  background:#D8C9B0;
+  padding:20px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo h1{
+  font-size:32px;
+}
+.logo span{ color:#B89C65; }
+
+.search{
+  flex:1;
+  margin:0 40px;
+  background:#fff;
+  border-radius:40px;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.search input{
+  border:none;
+  outline:none;
+  width:100%;
+  font-size:16px;
+}
+
+.icons{
+  display:flex;
+  gap:22px;
+  font-size:20px;
+}
+.icons a{
+  color:#B89C65;
+}
+
+
+
+
+/* TITLE */
+.wishlist-title{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  padding:50px 0 30px;
+  letter-spacing:4px;
+}
+
+/* CARD */
+.wishlist-card{
+  max-width:1200px;
+  margin:0 auto;
+  background:#fff;
+  display:flex;
+  gap:40px;
+  padding:40px;
+  border-radius:10px;
+}
+
+/* IMAGE */
+.wishlist-img{
+  flex:1.1;
+}
+.wishlist-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:6px;
+}
+
+/* CONTENT */
+.wishlist-content{
+  flex:1;
+  position:relative;
+}
+
+/* HEART */
+.wishlist-content .heart{
+  position:absolute;
+  right:0;
+  top:0;
+  font-size:26px;
+  color:#B89C65;
+}
+
+/* TEXT */
+.wishlist-content h2{
+  font-size:28px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.wishlist-content .address{
+  font-size:16px;
+  color:#444;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+.wishlist-content .cuisine{
+  font-size:16px;
+  margin-bottom:15px;
+}
+
+.wishlist-content .cost{
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.wishlist-content .cost span{
+  color:#B89C65;
+  font-weight:600;
+}
+
+/* STARS + ADD */
+.bottom-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:25px;
+}
+
+.stars{
+  color:#E6FF6A;
+  font-size:20px;
+}
+
+.add-more{
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* SHOW MORE */
+.show-more{
+  text-align:center;
+  margin:50px 0;
+}
+.show-more button{
+  background:#B89C65;
+  color:#fff;
+  border:none;
+  padding:14px 40px;
+  font-size:18px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .wishlist-card{
+    flex-direction:column;
+  }
+
+  .wishlist-title{
+    font-size:26px;
+  }
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .header{
+    flex-direction:column;
+    gap:20px;
+  }
+  .search{
+    width:100%;
+    margin:0;
+  }
+}
+/* ===== MAIN SECTION ===== */
+.main{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  padding:40px 60px;
+  gap:40px;
+}
+
+/* ===== LEFT CARD ===== */
+.card{
+  display:flex;
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  width:65%;
+}
+
+.card img{
+  width:45%;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:25px;
+  width:55%;
+  position:relative;
+}
+
+.card-content h2{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.card-content p{
+  color:#666;
+  margin-bottom:6px;
+}
+
+.price{
+  margin-top:15px;
+  font-size:24px;
+  font-weight:600;
+  color:#bfa46f;
+}
+
+.heart{
+  position:absolute;
+  top:20px;
+  right:20px;
+  font-size:24px;
+  color:#bfa46f;
+}
+
+.add-more{
+  margin-top:30px;
+  display:flex;
+  justify-content:flex-end;
+  font-weight:500;
+  cursor:pointer;
+}
+
+/* ===== ORDER REVIEW ===== */
+.review{
+  width:30%;
+  padding-top:20px;
+}
+
+.review h2{
+  font-size:24px;
+  margin-bottom:25px;
+}
+
+.review p{
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.total{
+  margin-top:20px;
+  font-size:22px;
+  font-weight:600;
+}
+
+.total span{
+  color:#bfa46f;
+}
+
+.btn{
+  margin-top:30px;
+  background:#bfa46f;
+  color:#fff;
+  border:none;
+  padding:14px 30px;
+  font-size:18px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+  background:#bfa46f;
+  padding:40px 60px;
+  margin-top:60px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:40px;
+  color:#fff;
+}
+
+.footer h3{
+  margin-bottom:15px;
+}
+
+.footer p{
+  margin-bottom:10px;
+  font-size:15px;
+}
+
+.footer-line{
+  height:1px;
+  background:#fff;
+  margin:50px 0;
+}
+
+
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:25px;
+}
+.footer-bottom p{
+  font-size:16px;
+}
+
+
+
+/* ================= COPYRIGHT BAR ================= */
+.copyright-bar{
+  background:#2f2f2f;
+  color:#fff;
+  padding:30px 80px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  margin:0;              /* 🔥 NO GAP */
+}
+
+/* CENTER TEXT */
+.copyright-text{
+  font-size:16px;
+  font-weight:500;
+  text-align:center;
+  flex:1;
+}
+
+/* SOCIAL ICONS */
+.social-icons{
+  display:flex;
+  gap:20px;
+  font-size:20px;
+}
+
+.social-icons .fa-facebook-f{ color:#1877f2; }
+.social-icons .fa-twitter{ color:#1da1f2; }
+.social-icons .fa-instagram{ color:#e1306c; }
+
+/* CONTACT DETAILS */
+.contact-details{
+  font-size:16px;
+  line-height:1.6;
+}
+
+.contact-details i{
+  margin-right:8px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:900px){
+  .copyright-bar{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .contact-details{
+    text-align:center;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="nav">
+ <a href="home.html">Home</a>
+  <a href="reservation.html">Reservation</a>
+  <a href="blog.html">Blog</a>
+  <a href="about us.html">About us</a>
+  <a href="contact.html">Contact us</a>
+  <a href="help.html">Help</a>
+</div>
+
+<!-- TITLE -->
+<div class="wishlist-title">
+  Our Whitelist
+</div>
+
+<!-- CARD -->
+<div class="wishlist-card">
+
+  <!-- IMAGE -->
+  <div class="wishlist-img">
+    <img src="Frame 30680.png" alt="Restaurant">
+  </div>
+
+  <!-- CONTENT -->
+  <div class="wishlist-content">
+
+    <i class="fa fa-heart heart"></i>
+
+    <h2>Grant Buffet</h2>
+
+    <div class="address">
+      Upper Ground Floor, East court, Phoenix Market City,<br>
+      Viman nagar, Chennai..
+    </div>
+
+    <div class="cuisine">
+      North Indian, Mohali, Italian, BBQ
+    </div>
+
+    <div class="cost">
+      Cost for two : <span>Rs.1000</span>
+    </div>
+
+    <div class="bottom-row">
+      <div class="stars">★★★★★</div>
+      <div class="add-more">Add more +</div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- SHOW MORE -->
+<div class="show-more">
+  <button>Show more</button>
+</div>
+
+
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+
+ <!-- LEFT CARD -->
+  <div class="card">
+    <img src="unsplash_O-hiJTQDa0I.png" alt="">
+    
+    <div class="card-content">
+      <div class="heart">♥</div>
+      <h2>Panno Catto</h2>
+      <p>North Indian, Mohali</p>
+      <p>Italian, BBQ</p>
+      <div class="price">₹ 240</div>
+      <div class="add-more">Add more +</div>
+    </div>
+  </div>
+
+  <!-- ORDER REVIEW -->
+  <div class="review">
+    <h2>Order Review</h2>
+    <p>Table Price: Rs: 1000</p>
+    <p>Menu Price: Rs: 240</p>
+    <div class="total">Total: <span>1240</span></div>
+    <button class="btn">Reserve to Pay</button>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>Company</h3>
+      <p>About Us</p>
+      <p>Contact Us</p>
+      <p>Customer Reviews</p>
+      <p>Add Your Restaurant</p>
+    </div>
+
+    <div>
+      <h3>Policy Info</h3>
+      <p>Terms & Conditions</p>
+      <p>Cookies Policy</p>
+      <p>Cancellation Policy</p>
+      <p>Privacy Policy</p>
+    </div>
+
+    <div>
+      <h3>Cities</h3>
+      <p>Chennai</p>
+      <p>Bangalore</p>
+      <p>Hyderabad</p>
+      <p>Mumbai</p>
+    </div>
+
+    <div>
+      <h3>Help</h3>
+      <p>Booking Status</p>
+      <p>Add Restaurant</p>
+    </div>
+  </div>
+</div>
+
+
+<!-- DIVIDER -->
+  <div class="footer-line"></div>
+
+  <!-- BOTTOM LINKS -->
+  <div class="footer-bottom">
+    <p>Restaurant in Chennai</p>
+    <p>Restaurant in Bangalore</p>
+    <p>Restaurant in Hyderabad</p>
+    <p>Restaurant in Pune</p>
+    <p>Restaurant in Kolkata</p>
+    <p>Restaurant in Mumbai</p>
+  </div>
+
+</footer>
+
+<!-- ================= COPYRIGHT BAR ================= -->
+<div class="copyright-bar">
+
+  <!-- CENTER TEXT -->
+  <div class="copyright-text">
+    © 2025 Book My Table.Co.in. All rights reserved.
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-instagram"></i>
+  </div>
+
+  <!-- CONTACT INFO -->
+  <div class="contact-details">
+    <p><i class="fa fa-phone"></i> (123) 8940-985498</p>
+    <p><i class="fa fa-envelope"></i> Info@Bookmytable.com</p>
+    <p><i class="fa fa-location-dot"></i> Chennai 54375387</p>
+  </div>
+
+</div>
+
+
+
+</body>
+</html>

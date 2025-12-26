@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:'Poppins', sans-serif;
+  background:#F5EBDD;
+}
+img{ display:block; }
+
+/* ================= NAVBAR ================= */
+/* ===== NAV BAR ===== */
+.nav{
+  background:#B89C65;
+  padding:18px 40px;
+  display:flex;
+  justify-content:space-around;
+  align-items:center;
+}
+
+.nav a{
+  text-decoration:none;
+  font-size:16px;
+  font-weight:500;
+  color:#F5EBDD;
+}
+
+/* HEADER */
+.header{
+  background:#D8C9B0;
+  padding:20px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo h1{
+  font-size:32px;
+}
+.logo span{ color:#B89C65; }
+
+.search{
+  flex:1;
+  margin:0 40px;
+  background:#fff;
+  border-radius:40px;
+  padding:12px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.search input{
+  border:none;
+  outline:none;
+  width:100%;
+  font-size:16px;
+}
+
+.icons{
+  display:flex;
+  gap:22px;
+  font-size:20px;
+}
+.icons a{
+  color:#B89C65;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .header{
+    flex-direction:column;
+    gap:20px;
+  }
+  .search{
+    width:100%;
+    margin:0;
+  }
+}
+
+/* TITLE */
+.contact-title{
+  text-align:center;
+  font-size:32px;
+  font-weight:600;
+  margin:40px 0 30px;
+}
+
+/* CARD */
+.contact-card{
+  background:#fff;
+  max-width:1100px;
+  margin:auto;
+  border-radius:30px;
+  padding:50px 60px;
+}
+
+/* GRID */
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px 60px;
+}
+
+/* LABEL */
+label{
+  font-size:20px;
+  font-weight:500;
+  margin-bottom:12px;
+  display:block;
+}
+
+/* INPUTS */
+input, textarea{
+  width:100%;
+  padding:14px;
+  border:1.5px solid #B89C65;
+  border-radius:10px;
+  font-size:16px;
+  outline:none;
+}
+
+/* TEXTAREA */
+textarea{
+  height:150px;
+  resize:none;
+}
+
+/* SUPPORT */
+.support{
+  margin-top:40px;
+}
+.support h3{
+  font-size:22px;
+  margin-bottom:10px;
+}
+.support p{
+  font-size:18px;
+}
+
+/* SUCCESS */
+.success{
+  text-align:right;
+  color:#B89C65;
+  font-size:20px;
+  margin-top:30px;
+}
+
+
+
+.contact-image-section{
+  width:100%;
+  margin:0;
+}
+.contact-image-section img{
+  width:100%;
+  height:420px;
+  object-fit:cover;
+  display:block;
+}
+/* RESPONSIVE */
+@media(max-width:900px){
+  .form-grid{
+    grid-template-columns:1fr;
+  }
+  .contact-card{
+    padding:40px 30px;
+  }
+}
+
+
+.footer{
+  background:#B89C65;
+  color:#fff;
+  padding:80px 90px 60px;
+  margin:0;
+}
+.footer-top{
+  display:flex;
+  justify-content:space-between;
+  gap:60px;
+}
+.footer-col h4{
+  font-size:20px;
+  margin-bottom:25px;
+}
+.footer-col p{
+  font-size:16px;
+  margin-bottom:14px;
+}
+.footer-line{
+  height:1px;
+  background:#fff;
+  margin:50px 0;
+}
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:25px;
+}
+.footer-bottom p{
+  font-size:16px;
+}
+
+.copyright-bar{
+  background:#2f2f2f;
+  color:#fff;
+  padding:30px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:30px;
+  margin:0;
+}
+.social-icons{
+  display:flex;
+  gap:20px;
+  font-size:20px;
+}
+.social-icons .fa-facebook-f{color:#1877f2;}
+.social-icons .fa-twitter{color:#1da1f2;}
+.social-icons .fa-instagram{color:#e1306c;}
+.contact-details p{
+  line-height:1.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .copyright-bar{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .footer-top,
+  .footer-bottom{
+    flex-direction:column;
+  }
+}
+
+</style>
+</head>
+<body>
+   <!-- NAVBAR -->
+<div class="nav">
+ <a href="home.html">Home</a>
+  <a href="reservation.html">Reservation</a>
+  <a href="blog.html">Blog</a>
+  <a href="about us.html">About us</a>
+  <a href="contact.html">Contact us</a>
+  <a href="help.html">Help</a>
+</div>
+
+<!-- TITLE -->
+<div class="contact-title">
+  Contact Us <i class="fa fa-headset"></i>
+</div>
+
+<!-- FORM CARD -->
+<div class="contact-card">
+
+  <div class="form-grid">
+
+    <div>
+      <label>Name</label>
+      <input type="text">
+    </div>
+
+    <div>
+      <label>Email id</label>
+      <input type="email">
+    </div>
+
+    <div>
+      <label>Mobile number</label>
+      <input type="text">
+    </div>
+
+    <div>
+      <label>Message for Query</label>
+      <textarea></textarea>
+    </div>
+
+  </div>
+
+  <!-- SUPPORT -->
+  <div class="support">
+    <h3>Customer Support</h3>
+    <p><i class="fa fa-phone"></i> Helpline Number : +91 98765 43210</p>
+  </div>
+
+  <!-- SUCCESS TEXT -->
+  <div class="success">
+    Submitted Success
+  </div>
+<!-- CONTACT IMAGE SECTION -->
+<section class="contact-image-section">
+  <img src="unsplash_48CkLuEGgWU.png" alt="Contact">
+</section>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <p>About Us</p>
+      <p>Contact Us</p>
+      <p>Customer Reviews</p>
+      <p>Add Your Restaurant</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Policy Info</h4>
+      <p>Terms & Conditions</p>
+      <p>Cookies Policy</p>
+      <p>Cancellation Policy</p>
+      <p>Privacy Policy</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Cities</h4>
+      <p>Chennai</p>
+      <p>Bangalore</p>
+      <p>Hyderabad</p>
+      <p>Mumbai</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <p>Booking Status</p>
+      <p>Add Restaurant</p>
+    </div>
+
+  </div>
+
+  <div class="footer-line"></div>
+
+  <div class="footer-bottom">
+    <p>Restaurant in Chennai</p>
+    <p>Restaurant in Pune</p>
+    <p>Restaurant in Bangalore</p>
+    <p>Restaurant in Kolkata</p>
+    <p>Restaurant in Hyderabad</p>
+    <p>Restaurant in Mumbai</p>
+  </div>
+
+</footer>
+
+
+<div class="copyright-bar">
+
+  <div class="copyright-text">
+    © 2025 Book My Table.Co.in. All rights reserved.
+  </div>
+
+  <div class="social-icons">
+    <i class="fab fa-facebook-f"></i>
+    <i class="fab fa-twitter"></i>
+    <i class="fab fa-instagram"></i>
+  </div>
+
+  <div class="contact-details">
+    <p><i class="fa fa-phone"></i> (123) 8940-985498</p>
+    <p><i class="fa fa-envelope"></i> Info@Bookmytable.com</p>
+    <p><i class="fa fa-location-dot"></i> Chennai 54375387</p>
+  </div>
+
+</div>
+</body>
+</html>
